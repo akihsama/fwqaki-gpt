@@ -1,0 +1,12 @@
+{
+  "name": "proxy",
+  "image": "mcr.microsoft.com/devcontainers/base:ubuntu",
+  "postStartCommand": "bash start.sh",
+  "portsAttributes": {
+    "2087": {
+      "label": "proxy",
+      "visibility": "public",
+      "onAutoForward": "notify"
+    }
+  }
+}
